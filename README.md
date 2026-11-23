@@ -1,26 +1,47 @@
-# 🧠 ReMind | استعد عقلك
+# ReMind | آخر خط
 
-### Motion Graphics Graduation Project
+**A 60-second animated short about a design student, an unfinished poster, and a scroll that lasts half an hour.**
 
-**Tagline:** Break the Scroll. Reclaim Your Mind.
+ReMind is a Motion Graphics graduation project for the **Digital Egypt Pioneers Initiative (DEPI)**. It explores the everyday habit behind the popular expression *brain rot*: opening a short video for a moment and losing track of what you meant to do.
 
----
+## 🎬 The Story
 
-## 📎 Project Name
-**ReMind — استعد عقلك**
+Younes, a design student, has spent a week drawing a poster. One last line around a crescent moon, and he can finally hang it on his wall. Just as he reaches for his pen, his phone lights up.
 
-## 📌 Project Overview
+He watches a goal, a recipe, a cat opening a door. With every swipe, the videos build into a spiral staircase. Younes keeps climbing until he recognizes the same cat. Back at his desk, the sunlight has moved across the page. Half an hour has passed. The line is still unfinished.
 
-ReMind is an educational motion graphics project that raises awareness about **Brain Rot**, a popular term describing the perceived effects of excessive consumption of low-value digital content, particularly short-form videos and endless social media scrolling.
+When Younes opens his phone again, **ReMind** appears. This fictional digital reminder gives him a moment to pause. He puts the phone down, picks up his pen, and finishes the line.
 
-Through engaging animation, visual storytelling, creative transitions, and sound design, the project explores how unhealthy digital habits may affect attention, productivity, and everyday life.
+**Closing line:** «ReMind. ارجع للي في إيدك.»
 
-The video encourages viewers to rethink their screen-time habits and develop a healthier relationship with technology.
+## 🎞️ Film Details
+
+| Detail | Description |
+| --- | --- |
+| Film title | آخر خط |
+| Format | 2D motion graphics short |
+| Duration | 60 seconds |
+| Structure | 12 scenes |
+| Voice-over | Egyptian Arabic, told from Younes’s perspective |
+| Audience | Students and young adults who watch short-form content |
+
+## 🎯 Project Objectives
+
+- Show how a brief interruption can quietly take time away from a creative task.
+- Use Younes’s experience to encourage viewers to reflect on their own scrolling habits.
+- Tell a complete story in one minute through character animation, visual transitions, and sound design.
+
+## 🎨 Creative Direction
+
+- **Visual motif:** The unfinished line connects the opening shot to the ending. We see Younes regain focus when his pen touches the paper again.
+- **Motion:** Each swipe speeds up the edit. Repeating video cards form a spiral staircase that leads Younes back to a clip he has already seen.
+- **Sound:** Fragments of videos gradually drown out the room. When Younes puts his phone down, the sound of pen on paper returns.
+- **Brand identity:** Violet, lime green, and deep indigo connect the ReMind logo and phone interface to Younes’s illustrated world.
 
 ## 👥 Team Members
 
 | # | Full Name | Role |
-|:---:|:---|:---|
+| --- | --- | --- |
 | 01 | Ahmed Mohamed Ahmed Mahmoud | **Team Leader** |
 | 02 | Islam Ahmed Abdel Ghani Mahrous | Team Member |
 | 03 | Mariam Mohamed Sayed Galal | Team Member |
@@ -30,79 +51,61 @@ The video encourages viewers to rethink their screen-time habits and develop a h
 
 **Galal Badr — جلال بدر**
 
-## 🎯 Project Objectives
+## 📅 Production Plan
 
-- Raise awareness about excessive social media consumption.
-- Explain the concept of Brain Rot through engaging visual storytelling.
-- Illustrate the potential effects of digital overstimulation on focus and productivity.
-- Encourage healthier digital habits and mindful content consumption.
-- Apply professional motion graphics techniques, animation principles, and sound design.
-- Deliver a visually engaging and educational animated video.
+| Stage | Tasks |
+| --- | --- |
+| Pre-production | Develop the concept, write the Egyptian Arabic script, and plan the timing of all 12 scenes. |
+| Design | Prepare Younes’s character, studio background, crescent poster, and ReMind phone interface for animation. |
+| Animation | Animate Younes, build the scrolling sequence and spiral staircase, and match the opening and closing shots of the poster. |
+| Post-production | Record and synchronize the voice-over, mix the sound effects, edit the film, and review the final export. |
 
-## 📦 Project Scope
+## 🛠️ Planned Production Tools
 
-The project includes the complete production of an educational motion graphics video.
+| Software | Purpose |
+| --- | --- |
+| Adobe Illustrator | Vector artwork, character assets, and interface elements |
+| Adobe Photoshop | Textures and background artwork |
+| Adobe After Effects | 2D animation, compositing, and transitions |
+| Adobe Premiere Pro | Editing, audio synchronization, and final export |
 
-### Pre-Production
-- Topic research and content development.
-- Scriptwriting and storytelling.
-- Moodboard and visual style development.
-- Storyboarding and scene planning.
+## 📦 Expected Deliverables
 
-### Production
-- Character and graphic element design.
-- 2D motion graphics animation.
-- Kinetic typography and creative transitions.
-- Visual effects and scene composition.
-
-### Post-Production
-- Voice-over recording and synchronization.
-- Sound effects and background music.
-- Color correction and final editing.
-- Final rendering and quality review.
-
-### Expected Deliverables
-- Main motion graphics video (approximately 90–120 seconds).
-- Script and storyboard.
-- Design assets and project source files.
-- Final rendered video.
-- Project documentation.
-
-## 📅 Project Plan (5 Weeks)
-
-| Week | Tasks |
-|:---:|:---|
-| Week 1 | Research, brainstorming, concept development, and scriptwriting |
-| Week 2 | Moodboard, visual identity, storyboard, and asset design |
-| Week 3 | Main animation production and scene development |
-| Week 4 | Animation refinement, transitions, voice-over, and sound design |
-| Week 5 | Final editing, quality review, rendering, and project presentation |
-
-## 🛠️ Production Tools
-
-- Adobe After Effects
-- Adobe Illustrator
-- Adobe Photoshop
-- Adobe Premiere Pro
+- Final 60-second animated film.
+- Egyptian Arabic voice-over script and illustrated storyboard.
+- Visual identity, design assets, and production source files.
+- Behance project showcase.
+- Final presentation documenting the production process and each team member’s contribution.
 
 ## 🔗 Project Resources
 
+### 💻 GitHub
+
+[View the ReMind project repository](https://github.com/0Ham0o/ReMind-Motion-Graphics)
+
 ### 📁 Google Drive
 
-[**📂 Open ReMind Project Files**](https://drive.google.com/drive/folders/17u1UuIWTTgxwH2KkuL3RM8vtz1pxxJaH?usp=sharing)
+[📂 Open ReMind Project Files](https://drive.google.com/drive/folders/17u1UuIWTTgxwH2KkuL3RM8vtz1pxxJaH?usp=sharing)
 
 ### 🎨 Design & Production
 
-- **Storyboard:** Coming Soon
-- **Motion Graphics Preview:** Coming Soon
-- **Final Video:** Coming Soon
+| Resource | Status |
+| --- | --- |
+| Voice-over script | Ready for recording |
+| Illustrated storyboard | 12 scenes prepared |
+| ReMind logo | Ready |
+| Motion graphics preview | Coming soon |
+| Final video | Coming soon |
+| Behance showcase | Coming soon |
 
 ## 📊 Project Status
 
-**Current Phase:** Planning & Pre-Production
+**Current Phase:** Pre-production  
+**Prepared:** Project concept, visual identity, timed script, and illustrated storyboard.  
+**Next milestone:** Assemble a 60-second animatic from the storyboard and a scratch voice-over to check pacing before animation.
 
 ---
 
 ### 🧠 ReMind — Break the Scroll. Reclaim Your Mind.
 
-*Motion Graphics Graduation Project | 2026*
+*Motion Graphics Graduation Project | Digital Egypt Pioneers Initiative | 2026*
