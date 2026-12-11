@@ -91,12 +91,12 @@ When Younes opens his phone again, **ReMind** appears. This fictional digital re
 
 | Resource | Status |
 | --- | --- |
-| Voice-over script | Ready for recording |
+| Voice-over script | Ready |
 | Illustrated storyboard | 12 scenes prepared |
 | ReMind logo | Ready |
-| Motion graphics preview | Coming soon |
-| Final video | Coming soon |
-| Behance showcase | Coming soon |
+| Motion graphics preview | Ready|
+| Final video | Ready |
+| PDF showcase | Ready |
 
 ## 📊 Project Status
 
